@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Captured by Caleb Carter | Sports Photography, Salt Lake Valley</title>
-<meta name="description" content="Sports photography for athletes, parents, high schools, and club teams in the Salt Lake Valley.">
+<meta name="description" content="Sports photography for athletes, parents, high schools and club teams in the Salt Lake Valley.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700&family=Public+Sans:wght@400;500;600&display=swap" rel="stylesheet">
@@ -239,6 +239,18 @@ section{padding:88px 0}
 .preview h1{font-size:clamp(36px,5vw,56px);margin:8px 0 20px}
 @media (max-width:760px){.write-form .row{grid-template-columns:1fr}.post-nav{grid-template-columns:1fr}.post-nav .next{grid-column:1;text-align:left}}
 
+/* Projects */
+.project-list{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px;margin-top:44px}
+.project{padding:28px 26px;border:1px solid var(--line);border-radius:8px;background:var(--surface)}
+.project h3{font-size:clamp(26px,2.6vw,32px);margin:6px 0 16px}
+.project p{margin:0 0 14px;color:var(--text);font-size:16.5px}
+.project .project-note{color:var(--muted);font-size:14px;font-style:italic;margin:0}
+.project-facts{display:grid;grid-template-columns:1fr;gap:0;margin:0 0 18px;border-top:1px solid var(--line)}
+.project-facts div{padding:10px 0;border-bottom:1px solid var(--line)}
+.project-facts dt{color:var(--muted);font-size:14px}
+.project-facts dd{margin:2px 0 0;font-weight:600;font-size:15.5px}
+@media (max-width:960px){.project-list{grid-template-columns:1fr}}
+
 /* Footer */
 footer{border-top:1px solid var(--line);padding:40px 0}
 .foot{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:20px}
@@ -270,7 +282,8 @@ dialog p{color:var(--muted);margin:10px 0 0;text-align:center;font-size:15px}
   body{font-size:16px}
   section{padding:64px 0}
   .bar{padding:10px 0;justify-content:center}
-  nav a{padding:10px 12px}
+  nav ul{flex-wrap:wrap;justify-content:center}
+  nav a{padding:10px 9px;white-space:nowrap}
   .who,.tiers,.tiers-two,.notes,.facts,.checklist,.pair{grid-template-columns:1fr}
   .who div,.who div+div{padding:20px 0 0;border-left:0}
   .facts div:nth-child(odd){padding-right:0}
@@ -292,6 +305,7 @@ dialog p{color:var(--muted);margin:10px 0 0;text-align:center;font-size:15px}
         <li><a href="#home" data-page="home">Home</a></li>
         <li><a href="#pricing" data-page="pricing">Pricing</a></li>
         <li><a href="#about" data-page="about">About Me</a></li>
+        <li><a href="#projects" data-page="projects">Projects</a></li>
         <li><a href="#blog" data-page="blog">Blog</a></li>
       </ul>
     </nav>
@@ -305,7 +319,7 @@ dialog p{color:var(--muted);margin:10px 0 0;text-align:center;font-size:15px}
     <img src="img/hero.jpg" alt="A soccer forward in a blue and white striped jersey fights through a defender to strike the ball">
     <div class="wrap">
       <h1 id="hero-title">They only play this game once.</h1>
-      <p>Sports photography for athletes, parents, and teams across the Salt Lake Valley. Tell me the game and I'll be on the sideline.</p>
+      <p>Sports photography for athletes, parents and teams across the Salt Lake Valley. Tell me the game and I'll be on the sideline.</p>
       <div class="actions">
         <a class="btn btn-primary" href="#book">Book a game</a>
         <a class="btn btn-ghost" href="#pricing">See pricing</a>
@@ -318,7 +332,7 @@ dialog p{color:var(--muted);margin:10px 0 0;text-align:center;font-size:15px}
       <h2 id="who-title">Who I shoot for</h2>
       <div class="who">
         <div><h3>Parents</h3><p>You watch the game. I'll catch the moments you'd miss behind a phone screen.</p></div>
-        <div><h3>High schools</h3><p>Game-day coverage for athletics, yearbook, and team social media.</p></div>
+        <div><h3>High schools</h3><p>Game-day coverage for athletics, yearbook and team social media.</p></div>
         <div><h3>Club teams</h3><p>Full-roster galleries every family on the team can download.</p></div>
         <div><h3>Recruits</h3><p>Sharp action shots built for recruiting profiles and coach outreach.</p></div>
       </div>
@@ -395,7 +409,7 @@ dialog p{color:var(--muted);margin:10px 0 0;text-align:center;font-size:15px}
         </div>
       </div>
       <ol class="steps">
-        <li><div><strong>Send your game details</strong><span>A quick DM with the sport, date, and location.</span></div></li>
+        <li><div><strong>Send your game details</strong><span>A quick DM with the sport, date and location.</span></div></li>
         <li><div><strong>I confirm within 24 hours</strong><span>We lock in the package and who I'm focusing on.</span></div></li>
         <li><div><strong>I shoot the game</strong><span>Sideline coverage from warmups to the final whistle.</span></div></li>
         <li><div><strong>Your gallery arrives in 72 hours</strong><span>Edited, full-resolution photos ready to download and share.</span></div></li>
@@ -452,7 +466,7 @@ dialog p{color:var(--muted);margin:10px 0 0;text-align:center;font-size:15px}
       </article>
       <article class="tier">
         <h3>Tournament Day</h3>
-        <p class="for">Wrestling, track, volleyball, swim, and other all-day events.</p>
+        <p class="for">Wrestling, track, volleyball, swim and other all-day events.</p>
         <div class="price">$150</div>
         <ul>
           <li>One athlete, every match or event that day</li>
@@ -464,13 +478,13 @@ dialog p{color:var(--muted);margin:10px 0 0;text-align:center;font-size:15px}
       </article>
     </div>
 
-    <h2 class="tier-group">For teams, clubs, and schools</h2>
+    <h2 class="tier-group">For teams, clubs and schools</h2>
     <div class="tiers tiers-two">
       <article class="tier feature">
         <span class="tag">No cost to the team</span>
         <h3>Team Gallery</h3>
         <p class="for">Free for the team to book. Families buy only the photos they want.</p>
-        <div class="price">$25<small>/ athlete</small></div>
+        <div class="price">$25<small>per athlete</small></div>
         <ul>
           <li>I shoot the whole game, every player</li>
           <li>Private team gallery on Pixieset</li>
@@ -482,7 +496,7 @@ dialog p{color:var(--muted);margin:10px 0 0;text-align:center;font-size:15px}
       <article class="tier">
         <h3>Team Coverage</h3>
         <p class="for">High school and club teams. Every player, one gallery.</p>
-        <div class="price">$275<small>/ game</small></div>
+        <div class="price">$275<small>per game</small></div>
         <ul>
           <li>Full-roster game coverage</li>
           <li>100+ edited photos</li>
@@ -523,8 +537,8 @@ dialog p{color:var(--muted);margin:10px 0 0;text-align:center;font-size:15px}
       <div class="about-copy">
         <h1>Hi, I'm Caleb.</h1>
         <p class="lede">I'm a sports photographer based in South Jordan, Utah, and I started Captured by Caleb Carter to give athletes and families photos worth keeping long after the season ends.</p>
-        <p>I also work part-time in construction, installing fire sprinkler systems. That job taught me to show up early, work in any weather, and get the details right the first time. I bring the same habits to every sideline.</p>
-        <p>I'm also a student at Ensign College, studying communications with a focus on digital marketing, social media, and content creation. School is where I learn how great photos turn into stories that teams, schools, and athletes can actually use.</p>
+        <p>I also work part-time in construction, installing fire sprinkler systems. That job taught me to show up early, work in any weather and get the details right the first time. I bring the same habits to every sideline.</p>
+        <p>I'm also a student at Ensign College, studying communications with a focus on digital marketing, social media and content creation. School is where I learn how great photos turn into stories that teams, schools and athletes can actually use.</p>
 
         <h3 style="margin-top:34px">Sports I've shot, and where I'm headed</h3>
         <ul class="sports" aria-label="Sports">
@@ -558,6 +572,86 @@ dialog p{color:var(--muted);margin:10px 0 0;text-align:center;font-size:15px}
     </div>
   </section>
 </div>
+<!-- ================= PROJECTS ================= -->
+<div class="page" id="page-projects" hidden>
+  <section class="page-head" style="padding-bottom:88px">
+    <div class="wrap">
+      <h1 class="blog-title">Projects</h1>
+      <p class="lede">Words that work as hard as the photos. I'm a communications student at Ensign College, and these are my favorite pieces from my Writing for Communication Careers course: a video campaign, social posts, a press release, news and feature stories, and a newsletter. Each one was written for a different audience with a different job to do. Every brief explains what I made and why I made the choices I did.</p>
+      <div class="project-list">
+        <article class="project" id="project-1">
+          <p class="meta">Project 1</p>
+          <h3>Video Script and Video: "Stop Missing the Moment" (Sony Alpha)</h3>
+          <dl class="project-facts">
+            <div><dt>Format</dt><dd>2-minute vertical video (9:16) for Instagram Reels, TikTok and YouTube Shorts</dd></div>
+            <div><dt>Audience</dt><dd>Sports parents ages 30 to 50; aspiring student photographers ages 16 to 25</dd></div>
+          </dl>
+          <p>Most parents film every big play on their phone and end up with a blurry smear. I wrote and produced a spec campaign video for the Sony a6700 that shows that problem and fixes it from the same seat in the stands. I started with a creative brief, then wrote a scene-by-scene script with visuals, voiceover and on-screen text side by side. Every line has a caption so the video works with the sound off. The middle of the video is three split-screen "rounds": freeze the action, get closer and own the night game, so viewers leave able to name one thing a real camera does that a phone can't. I narrated it on camera as a working sports photographer.</p>
+          <p class="project-note">Class project; not affiliated with or endorsed by Sony.</p>
+        </article>
+        <article class="project" id="project-2">
+          <p class="meta">Project 2</p>
+          <h3>Social Media Posts: Sony Alpha Launch Posts</h3>
+          <dl class="project-facts">
+            <div><dt>Format</dt><dd>Instagram Reel caption and five Stories, TikTok post, YouTube Shorts title and description</dd></div>
+            <div><dt>Audience</dt><dd>Same sports parents and student creators as the video</dd></div>
+          </dl>
+          <p>One caption pasted everywhere doesn't work, so I researched what each platform rewards before writing. Instagram ranks on watch time and shares, so the Reel caption opens with "Too far. Too dark. Too fast." before the "more" cutoff and asks parents to send it to the friend who films every game from the bleachers. The Stories use a poll and a "which one was shot on the a6700?" quiz so viewers spot the difference themselves. TikTok behaves like a search engine, so the caption, on-screen text and voiceover all repeat "Phone vs. Sony a6700." Every post carries the same core line: "Your phone records the game. Sony Alpha captures the moment." I also set the metrics I'd track, led by watch time and shares instead of likes.</p>
+        </article>
+        <article class="project" id="project-3">
+          <p class="meta">Project 3</p>
+          <h3>Press Release: Utah Mammoth "Hometown Remix" Jersey</h3>
+          <dl class="project-facts">
+            <div><dt>Format</dt><dd>AP-style press release</dd></div>
+            <div><dt>Audience</dt><dd>Sports reporters and editors covering the NHL in Utah</dd></div>
+          </dl>
+          <p>The Utah Mammoth's Mountain Blue "Hometown Remix" jersey was returning to the ice Dec. 2, and I wrote the release a team PR staff would send to get it covered. The lede gives reporters the who, what and when in one sentence. The body leads with the details fans care about, like the tusk-shaped "snow shimmer" striping and the Wasatch Mountains on the hem, then lists the remaining home dates so editors can plan coverage. I kept the quotes natural so they add color instead of repeating facts, and I finished with a boilerplate, a media contact and notes to editors. I revised the final version after peer review.</p>
+          <p class="project-note">Class exercise written as if for the team; I am not employed by the Utah Mammoth.</p>
+        </article>
+        <article class="project" id="project-4">
+          <p class="meta">Project 4</p>
+          <h3>News Article #1: The Rising Cost of High School Sports</h3>
+          <dl class="project-facts">
+            <div><dt>Format</dt><dd>Hard news article, inverted pyramid</dd></div>
+            <div><dt>Audience</dt><dd>Utah families with student-athletes</dd></div>
+          </dl>
+          <p>Public school sports look free until the bills show up. I interviewed a varsity athlete and a parent to show the cost from both sides of the family budget, then backed their experience with Aspen Institute Project Play data showing family spending on youth sports rose 46% over five years. The athlete's quote that playing seems to depend on "how much money your family has" carries the story. I added an "At a Glance" table so readers can scan the hidden costs, from pay-to-play fees to gas for away games, in a few seconds.</p>
+        </article>
+        <article class="project" id="project-5">
+          <p class="meta">Project 5</p>
+          <h3>News Article #2: Student Parents and the Juggle to Graduate</h3>
+          <dl class="project-facts">
+            <div><dt>Format</dt><dd>News article built around a local example</dd></div>
+            <div><dt>Audience</dt><dd>College students, student parents and campus staff</dd></div>
+          </dl>
+          <p>Student parents finish college at much lower rates than classmates without kids, and time is a big reason why. I opened with one South Jordan family, a dental assistant and mom of a 4-month-old whose husband is finishing his degree, and then widened the lens with data from the Institute for Women's Policy Research, the American Council on Education and the U.S. Bureau of Labor Statistics. The weekly child care schedule shows the problem better than a statistic can. Because the source is my wife, I disclosed that relationship at the end of the article so readers can judge the story fairly.</p>
+        </article>
+        <article class="project" id="project-6">
+          <p class="meta">Project 6</p>
+          <h3>Feature Article: "Precision Over Hollywood"</h3>
+          <dl class="project-facts">
+            <div><dt>Format</dt><dd>Human-interest feature</dd></div>
+            <div><dt>Audience</dt><dd>General readers; anyone curious about the skilled trades</dd></div>
+          </dl>
+          <p>I work part-time installing fire sprinklers, and one of my coworkers has hung pipe for 32 years. I interviewed him about the career he fell into, the night a system his crew installed put out a warehouse fire, and what he's passing on to apprentices before he retires. I opened in a crawlspace under a historic hotel to put readers on the job, then used National Fire Protection Association data to bust the movie myth that one sprinkler floods a whole building. His grandkids and the fishing rod waiting for him in retirement give the story its heart.</p>
+        </article>
+        <article class="project" id="project-7">
+          <p class="meta">Project 7</p>
+          <h3>Newsletter #1: The Tacodilla Insider</h3>
+          <dl class="project-facts">
+            <div><dt>Format</dt><dd>Email newsletter for a made-up restaurant, Teresa's Tacodilla</dd></div>
+            <div><dt>Audience</dt><dd>Ensign College students</dd></div>
+          </dl>
+          <p>Students have about 20 minutes for lunch between classes and work, so the newsletter has one job: get them to order ahead and skip the line. Before writing, I studied Morning Brew, TLDR and James Clear's 3-2-1 newsletter, then wrote a creative brief. The issue goes out at 10:15 a.m., right before the lunch decision, with a subject line under 50 characters so it doesn't cut off on a phone. It keeps to three short sections and one orange "Order Ahead &amp; Skip the Line" button, so every part of the email points to the same click.</p>
+        </article>
+      </div>
+      <p class="fine" style="margin-top:28px">Some projects are class work written for real brands. They are not affiliated with or endorsed by those brands.</p>
+      <div class="actions" style="margin-top:28px">
+        <a class="btn btn-primary" href="https://www.linkedin.com/in/caleb-carter-8a6a531a0/" target="_blank" rel="noopener">Like what you see? Let's talk</a>
+      </div>
+    </div>
+  </section>
+</div>
 <!-- ================= BLOG ================= -->
 
 <div class="page" id="page-blog" hidden>
@@ -566,7 +660,7 @@ dialog p{color:var(--muted);margin:10px 0 0;text-align:center;font-size:15px}
       <div class="blog-head">
         <div>
           <h1 class="blog-title">Sideline Notes</h1>
-          <p class="lede">Game recaps, editing breakdowns, faith, and lessons from learning to write and shoot better every week.</p>
+          <p class="lede">Game recaps, editing breakdowns, faith and lessons from learning to write and shoot better every week.</p>
         </div>
       </div>
       <div class="filters" id="filters" role="group" aria-label="Filter posts"></div>
@@ -725,8 +819,8 @@ dialog p{color:var(--muted);margin:10px 0 0;text-align:center;font-size:15px}
   }
 
   /* ---------- Router ---------- */
-  var pages=['home','pricing','about','blog','post'];
-  var titles={home:'Captured by Caleb Carter | Sports Photography',pricing:'Pricing | Captured by Caleb Carter',about:'About Me | Captured by Caleb Carter',blog:'Blog | Captured by Caleb Carter'};
+  var pages=['home','pricing','about','projects','blog','post'];
+  var titles={home:'Captured by Caleb Carter | Sports Photography',pricing:'Pricing | Captured by Caleb Carter',about:'About Me | Captured by Caleb Carter',projects:'Projects | Captured by Caleb Carter',blog:'Blog | Captured by Caleb Carter'};
   var legacy={'blog-sharper-sports-photos':'post/sharper-sports-photos','blog-byu-vs-utah':'post/byu-vs-utah-under-the-lights'};
   function show(){
     var h=decodeURIComponent((location.hash||'#home').slice(1));

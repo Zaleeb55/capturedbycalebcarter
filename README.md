@@ -22,6 +22,6 @@ Sports photography portfolio and blog (Sideline Notes), hosted on Netlify.
 
 ## How it works
 
-- `index.html` is the whole site (Home, Pricing, About, Blog). It loads `posts.json` to show the blog.
+- `index.html` is the whole site (Home, Pricing, About, Projects, Blog). It loads `posts.json` to show the blog.
 - `build-posts.js` runs on every Netlify deploy and combines everything in `posts/` into `posts.json`.
 - `admin/` is the post editor (Decap CMS). Photos uploaded there go in `img/uploads/`.
